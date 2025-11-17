@@ -43,8 +43,13 @@ I enjoy building scalable systems, clean architectures, and high-quality enterpr
 - ✔️ Strong expertise in **Java & Spring Boot** for building scalable backend systems.  
 - ✔️ Experience developing **microservices** with inter-service communication, Kafka event streaming, and distributed systems principles.  
 - ✔️ Built multiple end-to-end projects using **Angular** for frontend and Java for backend.  
-- ✔️ Skilled in writing clean, maintainable code following industry best practices.  
+- ✔️ Skilled in writing clean, maintainable code based on industry best practices.  
 - ✔️ Worked in Agile environments with CI/CD pipelines, code reviews, and automated testing.
+
+---
+
+## 🏆 Certifications
+Java SE 8 Programmer 1 (1Z0-808)
 
 ---
 
@@ -70,6 +75,7 @@ I enjoy building scalable systems, clean architectures, and high-quality enterpr
 
 - **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/krishnamoorthy-bs)  
 - **Email:** krishnamoorthyb.dev@gmail.com  
+- **Stackoverflow:** [stackoverflow](https://stackoverflow.com/users/8532258/krishnamoorthy-b)
 
 ---
 
